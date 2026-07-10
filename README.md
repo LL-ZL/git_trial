@@ -1,2 +1,3 @@
 Commit with readme.
-This is from branch. Can you see me in main?
+This is a conflict test
+This is a conflict test
